@@ -9,7 +9,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <meta name="yandex-verification" content="b4551322ca494e32" />
-    <meta name="google-site-verification" content="bCSus3tabq5C7HjQtSbFKegUJXrhsYpxgHG5R8DCDZA" />
+    <meta name="google-site-verification" content="Wf_x9Y2BRGrliIKf4VrQs-ML8IiBLnmhRkBTrvTWgK0" />
     <meta name="csrf-token" content="{{ csrf_token() }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 

@@ -6,6 +6,7 @@ use Illuminate\Support\ServiceProvider;
 use App\Models\Category;
 use Illuminate\Support\Facades\View;
 use Opcodes\LogViewer\Facades\LogViewer;
+use Illuminate\Support\Facades\URL;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -24,6 +25,10 @@ class AppServiceProvider extends ServiceProvider
     {
         // $categories = Category::all();
         // View::share('categories', $categories);
+
+        if ($this->app->environment('production')) {
+            URL::forceScheme('https');
+        }
 
         LogViewer::auth(function ($request) {
             return $request->user()
